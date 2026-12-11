@@ -21,7 +21,7 @@
 Ссылка на прототип из задания 11 (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/proto/nZJEL0zEp25SSmdWsXO4Mn/p31-%C2%B7-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-N?node-id=45-673&viewport=425%2C425%2C0.25&t=dmnon9mky1piFh6F-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=45%3A673&page-id=9%3A2
 ```
 
 ## Как устроен сегодняшний день
