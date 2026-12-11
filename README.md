@@ -194,29 +194,29 @@ https://www.figma.com/proto/nZJEL0zEp25SSmdWsXO4Mn/p31-%C2%B7-%D0%9A%D0%BE%D0%BC
 
 | Стиль | HEX |
 |---|---|
-| `Dark/Neutral/0` | |
-| `Dark/Neutral/50` | |
-| `Dark/Neutral/100` | |
-| `Dark/Neutral/300` | |
-| `Dark/Neutral/500` | |
-| `Dark/Neutral/700` | |
-| `Dark/Neutral/900` | |
-| `Dark/Primary/100` | |
-| `Dark/Primary/300` | |
-| `Dark/Primary/500` | |
-| `Dark/Primary/700` | |
-| `Dark/Primary/900` | |
+| `Dark/Neutral/0` | `#14161A` |
+| `Dark/Neutral/50` | `#1D2026` |
+| `Dark/Neutral/100` | `#282C34` |
+| `Dark/Neutral/300` | `#3A3F4B` |
+| `Dark/Neutral/500` | `#9AA1AE` |
+| `Dark/Neutral/700` | `#C5CCD8` |
+| `Dark/Neutral/900` | `#F1F3F6` |
+| `Dark/Primary/100` | `#3B1E12` |
+| `Dark/Primary/300` | `#C25120` |
+| `Dark/Primary/500` | `#F27D4B` |
+| `Dark/Primary/700` | `#F8B294` |
+| `Dark/Primary/900` | `#FCD7C7` |
 
 ## Контраст тёмной темы
 
 | № | Текст | Фон | Контраст | AA (да / нет) |
 |---|---|---|---|---|
-| 1 | `Dark/Neutral/900` | `Dark/Neutral/0` | | |
-| 2 | `Dark/Neutral/500` | `Dark/Neutral/0` | | |
-| 3 | `Dark/Neutral/900` | `Dark/Neutral/50` | | |
-| 4 | `Dark/Neutral/500` | `Dark/Neutral/50` | | |
-| 5 | `Dark/Neutral/0` | `Dark/Primary/500` | | |
-| 6 | `Dark/Primary/700` | `Dark/Primary/100` | | |
+| 1 | `Dark/Neutral/900` (`#F1F3F6`) | `Dark/Neutral/0` (`#14161A`) | `16.38` | да |
+| 2 | `Dark/Neutral/500` (`#9AA1AE`) | `Dark/Neutral/0` (`#14161A`) | `7.12` | да |
+| 3 | `Dark/Neutral/900` (`#F1F3F6`) | `Dark/Neutral/50` (`#1D2026`) | `14.72` | да |
+| 4 | `Dark/Neutral/500` (`#9AA1AE`) | `Dark/Neutral/50` (`#1D2026`) | `6.40` | да |
+| 5 | `Dark/Neutral/0` (`#14161A`) | `Dark/Primary/500` (`#F27D4B`) | `6.68` | да |
+| 6 | `Dark/Primary/700` (`#F8B294`) | `Dark/Primary/100` (`#3B1E12`) | `8.04` | да |
 
 ## Как сдать работу через GitHub
 
